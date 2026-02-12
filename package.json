@@ -6,7 +6,7 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "build": "tsc",
-    "serve": "node dist/index.js"
+    "serve": "tsc && node dist/index.js"
   },
   "author": "",
   "license": "ISC",
@@ -17,6 +17,9 @@
     "typescript": "^5.9.3"
   },
   "dependencies": {
-    "express": "^5.2.1"
+    "@langchain/core": "^1.1.19",
+    "@langchain/ollama": "^1.2.2",
+    "express": "^5.2.1",
+    "langchain": "^1.2.18"
   }
 }
